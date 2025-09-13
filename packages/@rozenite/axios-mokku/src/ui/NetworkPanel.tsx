@@ -196,14 +196,21 @@ export const NetworkPanel: React.FC = () => {
     }
 
     const rule: MockRule = {
-      id: undefined as any,
+      // Preserve the ID if we're editing an existing rule
+      id:
+        state.selectedItem?.type === "mock"
+          ? state.selectedItem.rule.id
+          : (undefined as any),
       active: true,
       match: { url: url.trim(), method },
       status: Number.isFinite(status) ? status : MOCK_CONFIG.DEFAULT_STATUS,
       headers: { "content-type": "application/json" },
       body: body.trim(),
       delayMs: Number.isFinite(delay) ? delay : MOCK_CONFIG.DEFAULT_DELAY,
-      createdAt: Date.now(),
+      createdAt:
+        state.selectedItem?.type === "mock"
+          ? state.selectedItem.rule.createdAt
+          : Date.now(),
       updatedAt: Date.now(),
     };
 
