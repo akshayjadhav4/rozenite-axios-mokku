@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "rozenite:dev": "pnpm --filter @rozenite/axios-mokku dev",
+    "run:app": "ROZENITE_DEV_MODE=@rozenite/axios-mokku pnpm --filter mobile start"
   },
   "keywords": [],
   "author": "",

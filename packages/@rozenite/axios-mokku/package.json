@@ -19,7 +19,7 @@
     "typescript": "^5.7.3",
     "rozenite": "1.0.0-alpha.3",
     "react-native-web": "0.21.0",
-    "react-dom": "19.0.0"
+    "react-dom": "19.1.0"
   },
   "peerDependencies": {
     "react": "*",
