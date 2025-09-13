@@ -1,8 +1,8 @@
 export default {
   panels: [
     {
-      name: 'Hello world!',
-      source: './src/hello-world.tsx',
+      name: "AxiosMokku",
+      source: "./src/ui/App.tsx",
     },
   ],
 };
