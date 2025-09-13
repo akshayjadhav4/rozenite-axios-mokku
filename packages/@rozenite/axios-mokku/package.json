@@ -1,0 +1,31 @@
+{
+  "name": "@rozenite/axios-mokku",
+  "version": "0.0.1",
+  "description": "Mock API responses in React Native (Rozenite plugin) — customize response body, status, and delay without changing your code.",
+  "type": "module",
+  "main": "./dist/react-native.cjs",
+  "module": "./dist/react-native.js",
+  "types": "./dist/react-native.d.ts",
+  "scripts": {
+    "build": "rozenite build",
+    "dev": "rozenite dev"
+  },
+  "dependencies": {
+    "@rozenite/plugin-bridge": "1.0.0-alpha.3"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "@rozenite/vite-plugin": "1.0.0-alpha.3",
+    "typescript": "^5.7.3",
+    "rozenite": "1.0.0-alpha.3",
+    "react-native-web": "0.21.0",
+    "react-dom": "19.0.0"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "@types/react": "*",
+    "axios": "*"
+  },
+  "license": "MIT"
+}
